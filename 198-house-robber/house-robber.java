@@ -3,7 +3,7 @@ class Solution {
         if(i>=nums.length){
             return 0;
         }
-        if(i+2<dp.length && dp[i]!=-1){
+        if(dp[i]!=-1){
             return dp[i];
         }
         int pick = nums[i] + dfs(nums , i+2,dp);
